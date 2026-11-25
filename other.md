@@ -24,6 +24,9 @@ published: true
 
 #### Professional Service, Contributions, and Interviews
 
+- Interview: [11/6(금) 풀영상｜청해부대 작전구역 확대, 호르무즈 파병은? 美 중간선거 이후 주가 급락! 공화당, AI 산업에 회의적?(하상응,김서영)｜[김은지의 뉴스IN] 261106 방송](https://www.youtube.com/live/RKRHWKIdYI8). 시사IN. November 6, 2026.
+- Interview: [[손석희의 12시] ‘보수 텃밭’ 텍사스도 무너져 … 미국 중간선거 격전지 7곳 개표 함께보기_송인근, 김서영, 김미선, 홍지연 | 미국 중간선거 특집 방송 | MBC 261104](https://youtu.be/pCGfW2uVt-I). MBC. November 4, 2026.
+- Interview: [[손석희의 12시] 역사에 색을 입히다, 사색 ep.8 미국 중간선거 이 영상으로 끝! w. 하상응 교수·김서영 교수](https://youtu.be/oRd_CoQf7YI). MBC. November 1, 2026.
 - Interview: [Threats, prayers and protests: the supporters backing South Korea’s impeached president](https://www.theguardian.com/world/2025/jan/28/yoon-suk-yeol-impeachment-charges-insurrection-supporters?CMP=share_btn_url). January 28, 2025.
 - Interview: [South Korea's Yoon vows to 'fight to the end' as leadership hangs in limbo](https://www.aljazeera.com/news/2024/12/12/south-koreas-yoon-vows-to-fight-to-the-end-as-leadership-hangs-in-limbo). December 12, 2024.
 - Interview: [바이든 울린 '먹고사니즘'…버지니아 대전(大戰) 승리한 트럼프는 다시 백악관 입성할까 / [김수형의 워싱턴 인사이트] / 비디오머그](https://www.youtube.com/watch?v=Vl5phgyYDoc&t=278s). November 15, 2021.
