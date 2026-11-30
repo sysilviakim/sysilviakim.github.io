@@ -12,3 +12,7 @@ Gemfile.lock
 
 beautiful-jekyll-theme-*.gem
 .Rproj.user
+
+# local assistant notes
+.claude/
+CLAUDE.md
