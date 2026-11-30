@@ -31,6 +31,7 @@ navbar-links:
     - Student Resources: "student"
     - Events: "events"
   Other: "other"
+  Blog: "blog"
 
 ################
 # --- Logo --- #
